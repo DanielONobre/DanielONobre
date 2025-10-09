@@ -1,5 +1,4 @@
 <div align="center">
-  <img src="https://googleusercontent.com/image_generation_content/0" width="250px" alt="Sua foto de perfil no estilo Minecraft">
   <h1>Olá, eu sou o Daniel! 👋</h1>
   <p><strong>Desenvolvedor Fullstack (PHP, Laravel, React & TypeScript)</strong></p>
   <p>Apaixonado por transformar ideias em código e construir aplicações web robustas e eficientes.</p>
