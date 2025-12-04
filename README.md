@@ -1,85 +1,129 @@
 <div align="center">
-  <h1>Olá, eu sou o Daniel! 👋</h1>
-  <p><strong>Desenvolvedor Fullstack (PHP, Laravel, React & TypeScript)</strong></p>
-  <p>Apaixonado por transformar ideias em código e construir aplicações web robustas e eficientes.</p>
-  
-  <p>
-    <a href="mailto:daniel.cfn2011@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
-    <a href="https://www.linkedin.com/in/carlos-daniel-farias-nobre/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  </p>
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=35&duration=3000&pause=1000&color=8F0D87&center=true&vCenter=true&width=1000&lines=Ol%C3%A1,+eu+sou+o+Daniel!;Desenvolvedor+Fullstack+Senior-Level;PHP+%7C+Laravel+%7C+React+%7C+TypeScript;Mestre+de+RPG+%26+World+Builder;Bem-vindo+ao+meu+universo+de+c%C3%B3digo!" alt="Typing SVG" />
 </div>
 
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,30,45,50&height=250&section=header&text=Architecting%20Scalable%20Solutions&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Web%20%7C%20Mobile%20%7C%20System%20Design&descAlignY=60&descAlign=50"/>
+</div>
+
+<div align="center">
+  <a href="https://www.linkedin.com/in/carlos-daniel-farias-nobre/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:daniel.cfn2011@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
+  </a>
+  <a href="https://github.com/DanielONobre">
+    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+  <a href="#">
+    <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"/>
+  </a>
+</div>
+
+<br />
+
 ---
 
-### 👨‍💻 Sobre Mim
+### 👨‍💻 O Arquiteto por Trás do Código
 
-<p>
-  Sou um Desenvolvedor Fullstack com experiência na criação de aplicações web modulares. Atualmente, trabalho em um ambiente profissional com <strong>PHP/Laravel</strong> no back-end e <strong>React/TypeScript</strong> no front-end. Estou sempre em busca de novos desafios e me dedicando a aprender novas tecnologias para aprimorar minhas habilidades.
-</p>
+Sou um **Desenvolvedor Fullstack** apaixonado por engenharia de software complexa e arquitetura modular. Meu foco não é apenas escrever código, mas criar **ecossistemas digitais** que resolvam problemas reais com elegância e performance.
 
-- 🚀 Trabalhando em um sistema de grande escala para gestão de documentos de órgãos públicos.
-- 🌱 Atualmente estudando e desenvolvendo um projeto pessoal com a **Stack MERN** (MongoDB, Express.js, React, Node.js).
-- 🎮 Nas horas vagas, gosto de criar personagens e mergulhar em mundos de RPG.
+Atualmente, combino a solidez do desenvolvimento corporativo (PHP/Laravel) com a inovação das stacks modernas (MERN/TypeScript), sempre buscando a refatoração perfeita e a escalabilidade.
 
----
-
-### 🛠️ Minha Stack de Tecnologias
-
-<table width="100%">
+<table>
   <tr>
-    <td align="center">
-      <strong>Front-End</strong><br><br>
-      <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
-      <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
-      <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
-      <img src="https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap">
+    <td width="50%">
+      <h3>🔭 Foco Atual</h3>
+      <ul>
+        <li><strong>Arquitetura Modular:</strong> Desenvolvendo sistemas de gestão de grande escala (SaaS e Gov).</li>
+        <li><strong>Fullstack Mastery:</strong> Migrando conceitos de <em>Clean Architecture</em> para aplicações React e Node.js.</li>
+        <li><strong>Mobile & Integrações:</strong> Criando soluções que integram Web, Mobile e APIs de mensageria (WhatsApp/Telegram).</li>
+      </ul>
     </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <strong>Back-End</strong><br><br>
-      <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP">
-      <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel">
-      <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js">
-      <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js">
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <strong>Bancos de Dados & Ferramentas</strong><br><br>
-      <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB">
-      <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">
-      <img src="https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white" alt="Git">
-      <img src="https://img.shields.io/badge/Firebase-ffca28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase">
+    <td width="50%">
+      <h3>⚡ Curiosidades</h3>
+      <ul>
+        <li>🛠️ <strong>Engenharia Geek:</strong> Fascinado por engenharia sci-fi (Braços do Dr. Octopus, Omnidroids).</li>
+        <li>🎲 <strong>RPG:</strong> Mestre de RPG, criando histórias complexas e fichas de personagens detalhadas.</li>
+        <li>🐧 <strong>Ambiente:</strong> Power User de VS Code e Linux, focado em produtividade máxima.</li>
+      </ul>
     </td>
   </tr>
 </table>
 
 ---
 
-### 🚀 Meu Projeto em Destaque
-
-<p>Atualmente estou construindo uma plataforma de carreiras, combinando funcionalidades do LinkedIn e Glassdoor. É meu principal projeto de portfólio para aprimorar minhas habilidades com a Stack MERN.</p>
-
-> **[Nome do Projeto] - Plataforma de Carreira**
-> 
-> *Descrição: Uma plataforma para profissionais buscarem empregos, avaliarem empresas e construírem suas redes de contatos.*
-> 
-> **Tecnologias:** React, Node.js, Express.js, MongoDB, Tailwind CSS.
->
-> > ---
-
-### 📊 Minhas Estatísticas no GitHub
+### 🛠️ Tech Stack & Arsenal
 
 <div align="center">
-  <a href="https://github.com/DanielONobre">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=DanielONobre&show_icons=true&theme=dracula&include_all_commits=true&count_private=true&locale=pt-br"/>
-    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DanielONobre&layout=compact&langs_count=7&theme=dracula&locale=pt-br"/>
-    <br>
-    <img align="center" src="https://github-readme-streak-stats.herokuapp.com?user=DanielONobre&theme=dracula&locale=pt_BR&date_format=j%20M%5B%20Y%5D" alt="GitHub Streak" />
+  
+| **Front-End Core** | **Back-End & API** | **Database & Cloud** | **Tools & DevOps** |
+|:---:|:---:|:---:|:---:|
+| <img src="https://skillicons.dev/icons?i=react,ts,js,html,css" /> | <img src="https://skillicons.dev/icons?i=php,laravel,nodejs,express" /> | <img src="https://skillicons.dev/icons?i=mysql,mongodb,firebase,postgres" /> | <img src="https://skillicons.dev/icons?i=git,github,vscode,docker,postman" /> |
+| <img src="https://skillicons.dev/icons?i=bootstrap,sass,tailwind,redux,nextjs" /> | <img src="https://skillicons.dev/icons?i=nginx,apache" /> | <img src="https://skillicons.dev/icons?i=sqlite" /> | <img src="https://skillicons.dev/icons?i=linux,bash" /> |
+
+</div>
+
+---
+
+### 🧬 Projetos em Desenvolvimento (Laboratório)
+
+Estou constantemente construindo novas ferramentas. Abaixo estão os principais projetos da minha "forja":
+
+| Projeto | Stack | Status | Descrição |
+| :--- | :--- | :---: | :--- |
+| **🏢 Plataforma de Carreiras Híbrida** | `MERN Stack` `Tailwind` | 🚧 Dev | Um ecossistema completo que une o networking do **LinkedIn** com a transparência do **Glassdoor**, incluindo um ATS (Sistema de Rastreamento de Candidatos) próprio. |
+| **✂️ Sistema de Gestão Barbearia** | `Mobile` `Web` `WhatsApp API` | 📅 Planejamento | App focado em agendamento e gestão, com forte integração via bots de **WhatsApp e Telegram** para notificações automáticas. |
+| **🎓 Next-Gen LMS** | `PHP` `Laravel` `React` | 💡 Conceito | Uma plataforma de ensino (Learning Management System) projetada para competir diretamente com o **Moodle**, focada em UX/UI moderna. |
+| **🐉 Indrasia** | `RPG` `Worldbuilding` | 🟢 Ativo | Repositório dedicado ao desenvolvimento de sistemas e lore para campanhas de RPG proprietárias. |
+
+---
+
+### 📊 Métricas do GitHub
+
+<div align="center">
+  <a href="https://github.com/ryo-ma/github-profile-trophy">
+    <img src="https://github-profile-trophy.vercel.app/?username=DanielONobre&theme=radical&no-frame=true&row=1&column=7&margin-w=15" alt="Trophies" />
+  </a>
+  
+  <br/><br/>
+
+  <div style="display: flex; justify-content: center; gap: 10px; align-items: flex-start; flex-wrap: wrap;">
+    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=DanielONobre&show_icons=true&theme=radical&include_all_commits=true&count_private=true&locale=pt-br&hide_border=false" alt="Stats" />
+    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DanielONobre&layout=compact&langs_count=8&theme=radical&locale=pt-br&hide_border=false" alt="Top Langs" />
+  </div>
+
+  <br/>
+
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=DanielONobre&theme=radical&locale=pt_BR&date_format=j%20M%5B%20Y%5D&mode=weekly" alt="GitHub Streak" />
+</div>
+
+<div align="center">
+  <img alt="Snake animation" src="https://github.com/DanielONobre/DanielONobre/blob/output/github-contribution-grid-snake.svg">
+</div>
+
+---
+
+### 💬 Vamos Conversar?
+
+<p align="center">
+  Estou sempre aberto a discutir arquitetura de software, novas tecnologias ou até mesmo qual a melhor build para um Bardo em D&D.
+</p>
+
+<div align="center">
+  <a href="https://wa.me/seu_numero_aqui">
+    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp">
+  </a>
+  <a href="https://t.me/seu_usuario">
+    <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram">
+  </a>
+  <a href="https://instagram.com/seu_usuario">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
   </a>
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=8F0D87&height=120&section=footer"/>
+<div align="center">
+  <br>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,30,45,50&height=120&section=footer&desc=Thanks%20for%20visiting!&descAlign=50&descAlignY=50"/>
+</div>
