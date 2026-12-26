@@ -1,0 +1,43 @@
+{
+  "perfil": "DanielONobre",
+  "titulo": "Daniel Nobre",
+  "subtitulo": "desenvolvedor full stack e mestre de RPG",
+  "recorde": "A Forja",
+  "ventos": ["Laravel", "React", "TypeScript", "PHP", "Next.js", "Postgres", "Docker", "Java"],
+  "cidades": [
+    {
+      "nome": "Zappy HR",
+      "data": "2026-03-01"
+    },
+    {
+      "nome": "ERAS",
+      "data": "2026-05-01"
+    },
+    {
+      "nome": "Vaxon",
+      "data": "2026-06-20"
+    },
+    {
+      "nome": "Eldoria",
+      "data": "2026-09-02"
+    }
+  ],
+  "camadas": [
+    {
+      "nome": "Front-end",
+      "itens": ["React", "TypeScript", "Next.js", "Inertia", "Tailwind CSS"]
+    },
+    {
+      "nome": "Back-end",
+      "itens": ["PHP", "Laravel", "NestJS", "Java com Spring Boot"]
+    },
+    {
+      "nome": "Dados",
+      "itens": ["PostgreSQL", "MySQL", "Redis", "Prisma"]
+    },
+    {
+      "nome": "Infraestrutura",
+      "itens": ["Docker", "Nginx", "GitHub Actions", "Vercel"]
+    }
+  ]
+}

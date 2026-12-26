@@ -1,0 +1,42 @@
+name: Mapa
+
+on:
+  push:
+    branches: [main]
+    paths: ["mapa/**", ".github/workflows/mapa.yml"]
+  schedule:
+    - cron: "17 6 * * *" # 3h17 em Brasília
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency: mapa
+
+jobs:
+  desenhar:
+    runs-on: ubuntu-latest
+    env:
+      GITHUB_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Desenhar
+        run: node mapa/gerar.mjs saida
+
+      # A branch "output" tem sempre um commit só. Assim o histórico da main continua limpo.
+      - name: Publicar na branch output
+        working-directory: saida
+        run: |
+          git init -q -b output
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .
+          git commit -qm "Mapa de $(TZ=America/Sao_Paulo date +%d/%m/%Y)"
+          git push -qf "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}" output
+
+      # O GitHub desliga agendamentos de repositórios parados há 60 dias. Religar todo dia evita isso.
+      - name: Manter o agendamento ligado
+        if: github.event_name == 'schedule'
+        run: gh api -X PUT "repos/${GITHUB_REPOSITORY}/actions/workflows/mapa.yml/enable"
